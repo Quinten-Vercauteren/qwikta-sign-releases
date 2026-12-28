@@ -8,7 +8,7 @@ Qwikta Sign is een bewust eenvoudige tool om PDF's te ondertekenen, voor bedrijv
 
 Deze pagina bevat de installatiepakketten. Qwikta Sign is opensource; de broncode en de documentatie staan in de [hoofdrepo](https://github.com/Quinten-Vercauteren/qwikta-app) (de plaats kan nog veranderen bij publicatie).
 
-> Er is nog geen openbare versie. Zodra er een is, staat ze onder [Releases](../../releases).
+> De nieuwste versie staat onder [Releases](../../releases).
 
 ## Wat u krijgt
 
@@ -73,16 +73,16 @@ De installer draait met uw eigen rechten, in uw eigen abonnement. Niemand van bu
 
 ## Licentie
 
-Er is nog geen licentie gekozen voor deze pakketten.
+De pakketten bevatten de broncode van Qwikta Sign onder de [Apache-licentie 2.0](https://www.apache.org/licenses/LICENSE-2.0): gebruik, pas aan en host het zelf. Geen garantie.
 
 ---
 
 ## English
 
-Installers for **Qwikta Sign**, a simple tool for signing PDFs digitally. It runs entirely in **your own Azure subscription and your own Microsoft 365 tenant**; your documents never leave your environment. There is no public release yet; once there is, it appears under [Releases](../../releases).
+Installers for **Qwikta Sign**, a simple tool for signing PDFs digitally. It runs entirely in **your own Azure subscription and your own Microsoft 365 tenant**; your documents never leave your environment. The latest version is under [Releases](../../releases).
 
 **Features:** sign a PDF yourself (simple signature with your name, or optionally a qualified signature with a Belgian eID card and a card reader); let someone else sign through a personal link and a one-time e-mail code (simple signature with an audit report: it shows access to the e-mail address was checked, not the person's identity); audit trail and report; archive; optional SharePoint button. An electronic signature can be disputed, like a handwritten one: the audit report is evidence, not a guarantee.
 
 **Install:** download the zip from a release, unpack it completely on a Windows PC, open PowerShell in that folder and run `Get-Content -Raw -Encoding UTF8 .\Install-QwiktaSign.ps1 | Invoke-Expression`. Answer the questions (Enter accepts the proposal). What you need beforehand is in `docs\CHECKLIST.md` inside the zip (documents are in Dutch). The installer keeps no state: run it again to update.
 
-No license has been chosen for these packages yet.
+The packages contain the Qwikta Sign source under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0): use it, change it and host it yourself. No warranty.
