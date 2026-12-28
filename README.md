@@ -6,7 +6,7 @@
 
 Qwikta Sign is een bewust eenvoudige tool om PDF's te ondertekenen, voor bedrijven die een paar belangrijke documenten per jaar tekenen en geen licentie willen kopen voor elke manager die dat doet. De tool draait **in uw eigen Azure-abonnement en uw eigen Microsoft 365-tenant**. Uw documenten verlaten uw omgeving niet.
 
-Deze pagina bevat de installatiepakketten. Meer over het product staat op [qwikta.be](https://qwikta.be).
+Deze pagina bevat de installatiepakketten. Qwikta Sign is opensource; de broncode en de documentatie staan in de [hoofdrepo](https://github.com/Quinten-Vercauteren/qwikta-app) (de plaats kan nog veranderen bij publicatie).
 
 > Er is nog geen openbare versie. Zodra er een is, staat ze onder [Releases](../../releases).
 
